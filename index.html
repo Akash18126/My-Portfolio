@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">Akash</div>
+        <nav>
+            <a href="#hero">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <button id="svg">
+            <span id="menu-icon">☰</span>
+            <span id="close-icon">✕</span>
+        </button>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <h1>Hi, I'm Akash </h1>
+            <h2>MERN Stack Developer</h2>
+            <p>A Full Stack Web Developer with the ability to collaborate effectively and passionately. Focuses on
+                writing
+                clean code and providing user friendly applications.</p>
+            <button>Resume</button>
+        </section>
+
+        <section id="about" class="about">
+            <h2>About Me</h2>
+            <p>I'm Akash, a passionate MERN Stack Developer who enjoys learning new technologies and building web
+                applications. I love solving problems, writing clean code, and turning ideas into real-world projects.
+                I'm
+                continuously improving my development skills.</p>
+        </section>
+
+        <section id="skills" class="skills">
+            <h2>My Skills</h2>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>TypeScript</li>
+                <li>Git</li>
+            </ul>
+        </section>
+
+        <section id="projects" class="projects">
+            <h2>My Projects</h2>
+            <div class="cards">
+                <div class="project-card">
+                    <div class="rpro">
+                        <h3>Calculator</h3>
+                    </div>
+                    <p>Logic Starts From Here</p>
+                    <a href="#">View Project</a>
+                </div>
+
+                <div class="project-card">
+                    <div class="rpro">
+                        <h3>Todo List</h3>
+                    </div>
+                    <p>Know You Better</p>
+                    <a href="#">View Project</a>
+                </div>
+
+                <div class="project-card">
+                    <div class="rpro">
+                        <h3>Product Landing Page</h3>
+                    </div>
+                    <p>Know You Better</p>
+                    <a href="#">View Project</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <h2>Contact Me!</h2>
+            <p>Have a question, project, or just want to say hi? I'm always happy to connect!</p>
+            <a href="mailto:ak7845940@gmail.com">Email Me</a>
+            <form action="" method="post">
+                <label for="name">Name</label>
+                <input id="name" type="text" name="name" placeholder="Enter Name" required>
+                <label for="em">Email</label>
+                <input id="em" type="email" name="email" placeholder="Enter Email" required>
+                <label for="comments">Comment</label>
+                <textarea id="comments" name="comments" placeholder="Enter Your Comment" cols="50" rows="4"></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
