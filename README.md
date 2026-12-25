@@ -20,7 +20,13 @@ A personal portfolio website built using HTML, CSS, and JavaScript to showcase m
 
 ## 📸 Screenshots
 
-<!-- Add your project screenshots here -->
+### Desktop View
+
+![Desktop Screenshot](screenshots/desktop.png)
+
+### Mobile View
+
+![Mobile Screenshot](screenshots/mobile.png)
 
 ## 🌐 Live Demo
 
